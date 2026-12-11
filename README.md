@@ -1,4 +1,4 @@
-# Dauda Muazu Sulaiman (`muazdawud` | `atomicMCU`)
+# Dauda M. S. | Embedded Systems & Mechatronics
 **Mechatronics Engineering Student @ Bayero University Kano (BUK)**  
 *Bare-Metal Embedded Systems • Deterministic Firmware Architecture • Hardware-Software Co-Design*
 
@@ -42,9 +42,9 @@ My work tracks a deliberate progression from high-level prototyping (`Electronic
 
 ## Connect & Collaborate
 
-* **GitHub:** [@muazdawud](https://github.com/muazdawud)
+* **GitHub:** [muazdawud](https://github.com/muazdawud)
 * **LinkedIn:** [Dauda Muazu Sulaiman](https://www.linkedin.com/in/dauda-mu-azu-sulaiman-766a4137b)
-* **YouTube:** [@atomicMCU](https://www.youtube.com/@atomicMCU)
+* **YouTube:** [atomicMCU](https://www.youtube.com/@atomicMCU)
 * **Interests:** Arch Linux ricing, Aviation Maintenance Engineering, and Applied Calculus.
 * **Status:** Open to collaboration on low-level C projects and control system design.
 * **Location:** Kano, Nigeria
